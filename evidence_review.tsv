@@ -1,0 +1,8 @@
+claim	source	build	sample	evidence	QC	alternative	status	next_test
+Samsn1 loss	S4 797 and Fig 2	mm10	KaLwRij	WGS and published PCR	original publication	local mapping loss alone insufficient	published	check junction and flanks
+SNV counts	S5 8449-8450	mm10	KaLwRij	19042 alleles at 19041 positions	separate alleles	multiallelic site	recomputed from tables	readback
+S4 repeats	S4 1016/1061 1017/1055 1032/1058	mm10	KaLwRij	1057 distinct records	all nine columns	overlapping calls	recomputed from tables	cluster breakpoints
+Tnfrsf22 joint deletions	S6 1362-1363	mm10 NM_023680.5	conditional model	10 to 8 leucines	reference bases checked	repeat alignment artifact or different phase	hypothetical	spanning templates
+Tnfrsf22 Q79P	S5 7644	mm10	KaLwRij	one of ten missense rows	S5 annotation	other linked variants	recomputed from tables	read and transcript review
+WGS and WXS support	evidence/runs.tsv	mm10	KaLwRij	no reads processed	NA	low or ambiguous coverage	pending	readback both assays
+B6 contrast	evidence/runs.tsv	mm10	B6	absent from manifest	NA	substrain variation	pending	independent germline control
